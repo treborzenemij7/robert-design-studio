@@ -1,0 +1,15 @@
+{
+  "name": "robert-design-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Robert Design Studio — Antigravity Skills Suite (Canva Bridge, Figma Bridge & HyperFrames)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "canva": "node skills/canva-bridge/scripts/canva-bridge.mjs",
+    "figma": "node skills/figma-bridge/scripts/figma-bridge.mjs",
+    "hyperframes": "node skills/hyperframes/scripts/plugin-cli.mjs"
+  }
+}
