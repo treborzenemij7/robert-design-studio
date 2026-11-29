@@ -9,6 +9,7 @@ Suite de **Skills para Google Antigravity** (Desktop y Remote Agents) diseñada 
 | **`canva-bridge`** | [`skills/canva-bridge/`](./skills/canva-bridge/SKILL.md) | Sube activos multimedia (`PNG`, `JPG`, `GIF`, `MP4`), rellena plantillas de marca (*Autofill*) y exporta diseños finales mediante Canva Connect REST API v1. |
 | **`figma-bridge`** | [`skills/figma-bridge/`](./skills/figma-bridge/SKILL.md) | Extrae vectores `SVG`, imágenes `PNG` de alta resolución e inspecciona nodos/estilos directamente desde URLs de Figma usando Figma REST API v1. |
 | **`hyperframes`** | [`skills/hyperframes/`](./skills/hyperframes/SKILL.md) | Motor determinista para crear, animar y renderizar videos desde HTML/CSS/GSAP cuadro por cuadro, con presets editoriales, referencias de motion y CLI integrada. |
+| **`design-craft-mentor`** | [`skills/design-craft-mentor/`](./skills/design-craft-mentor/SKILL.md) | Sistema de dirección de arte y escuela activa: aplica Modos de Fusión (`Screen` / `Multiply`), *Clipping Masks* y jerarquía editorial explicando su equivalencia entre Photoshop, Figma y CSS/SVG. |
 
 > Nota: El directorio `.agent/skills` apunta automáticamente a `skills/` para compatibilidad inmediata al abrir este repositorio como workspace en Antigravity.
 
