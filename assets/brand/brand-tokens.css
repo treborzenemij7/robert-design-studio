@@ -1,0 +1,17 @@
+/* Robert Design Studio · tokens oficiales (manual de identidad v2026.2) */
+:root {
+  --emerald-noir: #14261E;
+  --antique-gold: #9B7844;
+  --stone-oyster: #BDB4A8;
+  --onyx-ink:     #141514;
+
+  /* derivados (mismo matiz, distinta luminosidad) */
+  --antique-gold-hi: #C9A66B;
+  --antique-gold-lo: #6E5530;
+  --emerald-lit:     #7FAF98;
+  --bone:            #E6E0D6;
+
+  --font-display: "SF Pro Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", system-ui, sans-serif;
+  --font-serif:   "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  --font-mono:    ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
