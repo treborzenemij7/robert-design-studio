@@ -1,0 +1,38 @@
+{
+  "id": "video_06",
+  "archivo_video": "./output/semana_actual/video_06.mp4",
+  "formato": "1080x1920 (9:16) H.264 + AAC 24fps",
+  "duracion_seg": 38,
+  "estado": "pendiente_aprobacion",
+  "angulo": "Proceso paso a paso",
+  "angulo_key": "proceso_paso_a_paso",
+  "hook_key": "arquitectura_en_segundos",
+  "visual_key": "diagrama_nodos_animado",
+  "cta_key": "palabra_clave_comentario",
+  "titulo": "De notas de llamada a propuesta PDF en 90 segundos",
+  "gancho_0_3s": "Tardas 2 horas haciendo cada propuesta y la mitad ni responde.",
+  "descripcion": "Si tardas 2 horas redactando cada propuesta, estás perdiendo ventas en frío. Con este flujo de 4 nodos pasas del audio de la reunión a un PDF con tu marca en 90 segundos, siempre con aprobación humana antes de enviarlo.\n\nComenta «PROPUESTA» si quieres implementarlo.",
+  "hashtags": [
+    "#propuestas",
+    "#ventasb2b",
+    "#automatizacionia",
+    "#freelancers",
+    "#diseño",
+    "#flujosia"
+  ],
+  "programacion_sugerida": {
+    "dia": "Sábado 02 Ene",
+    "fecha": "2027-01-02",
+    "timezone": "America/Caracas (VET, UTC-4)",
+    "horas": {
+      "instagram_reels": "12:30",
+      "youtube_shorts": "18:00",
+      "tiktok": "19:30"
+    },
+    "destinos": [
+      "Instagram Reels",
+      "YouTube Shorts",
+      "TikTok"
+    ]
+  }
+}

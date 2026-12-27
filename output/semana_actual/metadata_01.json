@@ -1,0 +1,38 @@
+{
+  "id": "video_01",
+  "archivo_video": "./output/semana_actual/video_01.mp4",
+  "formato": "1080x1920 (9:16) H.264 + AAC 24fps",
+  "duracion_seg": 38,
+  "estado": "pendiente_aprobacion",
+  "angulo": "Ahorro medible",
+  "angulo_key": "ahorro_medible",
+  "hook_key": "metrica_dolor_inmediato",
+  "visual_key": "diagrama_nodos_animado",
+  "cta_key": "palabra_clave_comentario",
+  "titulo": "Cómo responder leads en 45 segundos sin pagar CRM caro",
+  "gancho_0_3s": "Pierdes 6 horas a la semana respondiendo leads a mano.",
+  "descripcion": "Responde y califica prospectos en menos de 45 segundos con 4 nodos conectados (Formulario -> IA -> CRM -> WhatsApp + Calendar). Recupera 6 horas semanales sin pagar un CRM costoso.\n\nComenta «FLUJO» si quieres la arquitectura lista para adaptar a tu negocio.",
+  "hashtags": [
+    "#automatizacionia",
+    "#n8n",
+    "#freelancers",
+    "#productividad",
+    "#negociosdigitales",
+    "#crm"
+  ],
+  "programacion_sugerida": {
+    "dia": "Lunes 28 Dic",
+    "fecha": "2026-12-28",
+    "timezone": "America/Caracas (VET, UTC-4)",
+    "horas": {
+      "instagram_reels": "12:30",
+      "youtube_shorts": "18:00",
+      "tiktok": "19:30"
+    },
+    "destinos": [
+      "Instagram Reels",
+      "YouTube Shorts",
+      "TikTok"
+    ]
+  }
+}

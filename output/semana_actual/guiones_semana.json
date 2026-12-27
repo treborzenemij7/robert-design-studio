@@ -1,0 +1,232 @@
+{
+  "semana": "2026-12-28_a_2027-01-03",
+  "timezone": "America/Caracas",
+  "palette": {
+    "bg_primary": "#14261E",
+    "bg_deep": "#141514",
+    "accent": "#9B7844",
+    "accent_hi": "#C9A66B",
+    "emerald_lit": "#7FAF98",
+    "text_secondary": "#BDB4A8",
+    "text_primary": "#E6E0D6"
+  },
+  "videos": [
+    {
+      "id": "video_01",
+      "dia": "Lunes 28 Dic",
+      "fecha_sugerida": "2026-12-28",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 38,
+      "angulo": "Ahorro medible",
+      "angulo_key": "ahorro_medible",
+      "hook_key": "metrica_dolor_inmediato",
+      "visual_key": "diagrama_nodos_animado",
+      "cta_key": "palabra_clave_comentario",
+      "titulo": "Cómo responder leads en 45 segundos sin pagar CRM caro",
+      "gancho_0_3s": "Pierdes 6 horas a la semana respondiendo leads a mano.",
+      "hook_metric": "6 h/sem",
+      "hook_sub": "PERDIDAS EN MENSAJES REPETIDOS",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "AHORRO MEDIBLE · 01", "headline": "Pierdes 6 horas", "accent": "cada semana", "sub": "Respondiendo y copiando leads a mano.", "big_stat": "6 h", "caption": "El 40 % de tu semana se va en trabajo que nadie paga." },
+        { "t0": 4, "t1": 12, "type": "compare", "eyebrow": "ANTES VS. DESPUÉS", "title": "Atención de prospectos", "before_label": "ANTES · MANUAL", "before_items": ["Respondes 4 h después", "Copias datos a Excel", "Olvidas el seguimiento"], "after_label": "DESPUÉS · FLUJO IA", "after_items": ["Respuesta en < 45 seg", "CRM actualizado solo", "Alerta exacta a las 48 h"], "caption": "Quien responde primero cierra 3 veces más rápido." },
+        { "t0": 12, "t1": 24, "type": "nodes", "eyebrow": "ARQUITECTURA · 4 NODOS", "title": "Tu filtro automático", "nodes": [
+          { "tag": "01 ENTRADA", "name": "Formulario Web / DM", "detail": "Captura nombre, rubro y necesidad" },
+          { "tag": "02 PROCESO IA", "name": "Agente Calificador", "detail": "Clasifica urgencia y redacta respuesta" },
+          { "tag": "03 REGISTRO", "name": "Google Sheets / CRM", "detail": "Guarda ficha sin copiar ni pegar" },
+          { "tag": "04 SALIDA", "name": "WhatsApp + Calendar", "detail": "Envía propuesta base y agenda 48 h" }
+        ], "caption": "Cuatro nodos conectados en n8n. Cero suscripciones caras." },
+        { "t0": 24, "t1": 32, "type": "counter", "eyebrow": "IMPACTO REAL AL AÑO", "title": "Tiempo facturable recuperado", "start": 0, "end": 312, "unit": "h / año", "sub": "6 horas semanales × 52 semanas = casi 8 semanas laborales.", "pills": ["< 45 s respuesta", "$0 CRM extra", "100 % tuyo"], "caption": "312 horas recuperadas para cobrar más proyectos." },
+        { "t0": 32, "t1": 38, "type": "cta", "eyebrow": "IMPLEMENTACIÓN", "headline": "Comenta", "accent": "«FLUJO»", "sub": "Te comparto el mapa de nodos para aplicarlo esta semana.", "footer_cta": "Guarda este video · Link en bio" }
+      ],
+      "descripcion": "Responde y califica prospectos en menos de 45 segundos con 4 nodos conectados (Formulario -> IA -> CRM -> WhatsApp + Calendar). Recupera 6 horas semanales sin pagar un CRM costoso.\n\nComenta «FLUJO» si quieres la arquitectura lista para adaptar a tu negocio.",
+      "hashtags": ["#automatizacionia", "#n8n", "#freelancers", "#productividad", "#negociosdigitales", "#crm"]
+    },
+    {
+      "id": "video_02",
+      "dia": "Martes 29 Dic",
+      "fecha_sugerida": "2026-12-29",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 40,
+      "angulo": "Contrarian / Optimización",
+      "angulo_key": "contrarian_optimizacion",
+      "hook_key": "comparativa_costo_real",
+      "visual_key": "barras_comparativa_precios",
+      "cta_key": "guardar_para_implementar",
+      "titulo": "Zapier vs Make vs n8n: la trampa del cobro por paso",
+      "gancho_0_3s": "El mismo flujo cuesta $300/mes o $10/mes según cómo cobra.",
+      "hook_metric": "$300 vs $10",
+      "hook_sub": "MISMO FLUJO · 10.000 EJECUCIONES",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "CONTRARIAN · 02", "headline": "$300/mes", "accent": "o $10/mes", "sub": "Mismo flujo de 5 pasos. Diferencia brutal de cobro.", "big_stat": "30×", "caption": "La mayoría elige mal su herramienta por no ver cómo factura." },
+        { "t0": 4, "t1": 13, "type": "compare", "eyebrow": "LA UNIDAD DE COBRO", "title": "10.000 corridas × 5 pasos", "before_label": "COBRO POR PASO", "before_items": ["Zapier: 50.000 tareas", "Make: 50.000 créditos", "Cada filtro suma costo"], "after_label": "COBRO POR EJECUCIÓN", "after_items": ["n8n: 10.000 ejecuciones", "Pasos ilimitados", "VPS propio ≈ $10/mes"], "caption": "Zapier y Make cuentan cada módulo; n8n cuenta el flujo completo." },
+        { "t0": 13, "t1": 25, "type": "bars", "eyebrow": "COSTO MENSUAL REAL · 2026", "title": "Escenario PyME (10k corridas)", "bars": [
+          { "label": "Zapier (por tarea)", "value": 300, "display": "~$300/mes", "tone": "muted" },
+          { "label": "Make (por crédito)", "value": 65, "display": "~$65/mes", "tone": "stone" },
+          { "label": "n8n Cloud", "value": 30, "display": "~$30/mes", "tone": "emerald" },
+          { "label": "n8n Self-Hosted", "value": 10, "display": "~$10/mes", "tone": "gold" }
+        ], "caption": "En un año, la diferencia supera los $3.400 dólares." },
+        { "t0": 25, "t1": 34, "type": "nodes", "eyebrow": "REGLA PRÁCTICA", "title": "Cuál elegir hoy", "nodes": [
+          { "tag": "ZAPIER", "name": "Pruebas rápidas (< 500)", "detail": "Máxima simpleza, costo alto al escalar" },
+          { "tag": "MAKE", "name": "Equipos sin servidor", "detail": "40–60 % más económico que Zapier" },
+          { "tag": "N8N", "name": "Flujos largos + IA", "detail": "Control total de datos y menor costo" }
+        ], "caption": "Empieza simple, pero migra antes de que la factura escale." },
+        { "t0": 34, "t1": 40, "type": "cta", "eyebrow": "GUARDA ESTA COMPARATIVA", "headline": "Comenta", "accent": "«N8N»", "sub": "Si quieres el checklist para migrar tus flujos sin romper nada.", "footer_cta": "Guarda este video · Comparte con tu socio" }
+      ],
+      "descripcion": "Un flujo de 5 pasos corriendo 10.000 veces al mes no cuesta igual en todas las plataformas:\n• Zapier cobra por paso (50.000 tareas)\n• Make cobra por módulo/crédito\n• n8n cobra por ejecución completa (o ~$10/mes en servidor propio)\n\nGuarda esta comparativa antes de escalar tus automatizaciones.",
+      "hashtags": ["#n8n", "#makecom", "#zapier", "#automatizacion", "#iaempresas", "#ahorrooperativo"]
+    },
+    {
+      "id": "video_03",
+      "dia": "Miércoles 30 Dic",
+      "fecha_sugerida": "2026-12-30",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 38,
+      "angulo": "Proceso paso a paso",
+      "angulo_key": "proceso_paso_a_paso",
+      "hook_key": "arquitectura_en_segundos",
+      "visual_key": "diagrama_nodos_animado",
+      "cta_key": "guardar_para_implementar",
+      "titulo": "Onboarding de clientes en 18 segundos (4 nodos)",
+      "gancho_0_3s": "Un cliente te paga y aún armas carpetas y correos a mano.",
+      "hook_metric": "18 seg",
+      "hook_sub": "DE PAGO CONFIRMADO A PROYECTO LISTO",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "PROCESO PASO A PASO · 03", "headline": "Cliente paga", "accent": "todo listo en 18 s", "sub": "Sin crear carpetas, contratos ni correos a mano.", "big_stat": "18 s", "caption": "La primera impresión tras el pago define toda la relación." },
+        { "t0": 4, "t1": 19, "type": "nodes", "eyebrow": "FLUJO DE 4 NODOS", "title": "Onboarding en piloto automático", "nodes": [
+          { "tag": "01 ENTRADA", "name": "Pago Confirmado", "detail": "Webhook de Stripe, PayPal o formulario" },
+          { "tag": "02 ESTRUCTURA", "name": "Google Drive + Docs", "detail": "Crea carpeta y contrato con datos reales" },
+          { "tag": "03 IA MENSAJE", "name": "Bienvenida Personalizada", "detail": "Redacta correo + WhatsApp con enlaces" },
+          { "tag": "04 SALIDA", "name": "Tablero + Kickoff", "detail": "Crea proyecto y envía link de reunión" }
+        ], "caption": "Cuatro nodos que ejecutan en segundos lo que toma 45 minutos." },
+        { "t0": 19, "t1": 27, "type": "compare", "eyebrow": "ANTES VS. DESPUÉS", "title": "Cada cliente nuevo", "before_label": "ANTES · 45 MIN", "before_items": ["Carpetas con errores", "Correos tarde o fríos", "Links rotos o faltantes"], "after_label": "DESPUÉS · 18 SEG", "after_items": ["Estructura idéntica", "Bienvenida inmediata", "Experiencia premium"], "caption": "Tu cliente percibe orden y nivel profesional desde el minuto 1." },
+        { "t0": 27, "t1": 32, "type": "counter", "eyebrow": "REDUCCIÓN OPERATIVA", "title": "Menos fricción administrativa", "start": 45, "end": 1, "unit": "min / cliente", "sub": "De 45 minutos manuales a menos de 1 minuto de revisión.", "pills": ["0 olvidos", "Imagen premium", "Escalable"], "caption": "Automatiza lo repetitivo para enfocarte en el diseño y estrategia." },
+        { "t0": 32, "t1": 38, "type": "cta", "eyebrow": "APLICACIÓN DIRECTA", "headline": "Guarda este", "accent": "esquema", "sub": "Y automatiza el onboarding de tu próximo cliente.", "footer_cta": "Comenta «ONBOARDING» · Link en bio" }
+      ],
+      "descripcion": "Deja de perder 45 minutos cada vez que entra un cliente nuevo. Con estos 4 nodos (Pago -> Drive/Contrato -> IA Bienvenida -> Tablero) todo queda listo en 18 segundos con estándar de agencia.\n\nGuarda este video para montarlo antes de tu próximo cierre.",
+      "hashtags": ["#onboarding", "#automatizacionia", "#agencias", "#freelance", "#flujosdetrabajo", "#n8n"]
+    },
+    {
+      "id": "video_04",
+      "dia": "Jueves 31 Dic",
+      "fecha_sugerida": "2026-12-31",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 38,
+      "angulo": "Ahorro medible",
+      "angulo_key": "ahorro_medible",
+      "hook_key": "metrica_dolor_inmediato",
+      "visual_key": "contador_horas_roi",
+      "cta_key": "palabra_clave_comentario",
+      "titulo": "Cobranza y facturas con IA: recupera 4.5 horas/semana",
+      "gancho_0_3s": "Perseguir facturas vencidas te roba 4.5 horas cada semana.",
+      "hook_metric": "4.5 h/sem",
+      "hook_sub": "SIN CONVERSACIONES INCÓMODAS",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "AHORRO MEDIBLE · 04", "headline": "4.5 horas", "accent": "cobrando a mano", "sub": "Revisar pagos, enviar recibos y recordar vencimientos.", "big_stat": "4.5 h", "caption": "Cobrar no debería consumir tus tardes ni generar incomodidad." },
+        { "t0": 4, "t1": 16, "type": "nodes", "eyebrow": "SECUENCIA INTELIGENTE", "title": "Flujo de cobranza 0 / +3 / +7", "nodes": [
+          { "tag": "DÍA 0", "name": "Emisión + Link de Pago", "detail": "Genera factura y registra vencimiento" },
+          { "tag": "DÍA +3", "name": "Recordatorio Cordial IA", "detail": "Mensaje breve con contexto del proyecto" },
+          { "tag": "DÍA +7", "name": "Escalamiento + Alerta", "detail": "Notifica a tu WhatsApp si sigue impaga" },
+          { "tag": "AL PAGAR", "name": "OCR Comprobante", "detail": "IA lee captura y marca pagado en Sheets" }
+        ], "caption": "El sistema distingue quién ya pagó y quién necesita aviso." },
+        { "t0": 16, "t1": 24, "type": "compare", "eyebrow": "IMPACTO EN FLUJO DE CAJA", "title": "Control financiero", "before_label": "MANUAL", "before_items": ["Facturas olvidadas", "Mensajes incómodos", "Caja impredecible"], "after_label": "AUTOMATIZADO", "after_items": ["Avisos puntuales", "Tono profesional", "Recibos conciliados"], "caption": "Profesionalismo constante sin depender de tu memoria." },
+        { "t0": 24, "t1": 32, "type": "counter", "eyebrow": "TIEMPO RECUPERADO", "title": "Al cierre del año", "start": 0, "end": 234, "unit": "h / año", "sub": "234 horas que vuelven a producción y ventas.", "pills": ["OCR automático", "Tono humano", "Cero atrasos"], "caption": "234 horas al año recuperadas con un solo flujo." },
+        { "t0": 32, "t1": 38, "type": "cta", "eyebrow": "PLANTILLA LISTA", "headline": "Comenta", "accent": "«COBRO»", "sub": "Y te envío la lógica exacta de los 4 nodos.", "footer_cta": "Guarda para tu negocio · Link en bio" }
+      ],
+      "descripcion": "Automatiza la emisión, el recordatorio escalonado (Día 0, +3 y +7) y la lectura de comprobantes con IA. Recupera 4.5 horas semanales y cobra a tiempo sin conversaciones incómodas.\n\nComenta «COBRO» para recibir el esquema completo.",
+      "hashtags": ["#facturacion", "#freelancers", "#automatizacion", "#ia", "#finanzasnegocio", "#productividad"]
+    },
+    {
+      "id": "video_05",
+      "dia": "Viernes 01 Ene",
+      "fecha_sugerida": "2027-01-01",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 40,
+      "angulo": "Contrarian / Optimización",
+      "angulo_key": "contrarian_optimizacion",
+      "hook_key": "mito_roto_herramientas",
+      "visual_key": "split_antes_despues",
+      "cta_key": "enlace_propuesta_bio",
+      "titulo": "No necesitas más apps de IA: conecta las que ya pagas",
+      "gancho_0_3s": "No necesitas otra app de IA. Necesitas conectar las 5 que ya pagas.",
+      "hook_metric": "5 → 1",
+      "hook_sub": "DE $140/MES EN SILOS A 1 SISTEMA",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "CONTRARIAN · 05", "headline": "No compres", "accent": "otra app de IA", "sub": "Tu problema no es falta de software: es desconexión.", "big_stat": "5 → 1", "caption": "Pagar 5 herramientas aisladas multiplica tu trabajo manual." },
+        { "t0": 4, "t1": 14, "type": "compare", "eyebrow": "CAOS VS. SISTEMA", "title": "Tu pila operativa mensual", "before_label": "5 APPS SUELTAS · $140", "before_items": ["WhatsApp sin registro", "Excel desactualizado", "Copiar y pegar diario"], "after_label": "1 FLUJO CONECTADO · $10", "after_items": ["Dato entra una vez", "IA ordena y resume", "Todo sincronizado"], "caption": "Una arquitectura conectada cuesta menos y rinde el triple." },
+        { "t0": 14, "t1": 24, "type": "bars", "eyebrow": "RECORTE DE SUSCRIPCIONES", "title": "Gasto operativo anual", "bars": [
+          { "label": "5 SaaS desconectados", "value": 1680, "display": "$1.680/año", "tone": "muted" },
+          { "label": "Stack híbrido medio", "value": 540, "display": "$540/año", "tone": "stone" },
+          { "label": "1 Hub conectado (n8n)", "value": 120, "display": "$120/año", "tone": "gold" }
+        ], "caption": "Recorta hasta $1.560 al año eliminando herramientas redundantes." },
+        { "t0": 24, "t1": 34, "type": "nodes", "eyebrow": "CONSOLIDACIÓN EN 3 NODOS", "title": "Menos software, más margen", "nodes": [
+          { "tag": "01 CAPTACIÓN", "name": "Web + WhatsApp", "detail": "Un único punto de entrada de clientes" },
+          { "tag": "02 CEREBRO IA", "name": "Router de Tareas", "detail": "Clasifica, resume y decide acción" },
+          { "tag": "03 OPERACIÓN", "name": "Base Única + Alertas", "detail": "Un solo panel real para todo el negocio" }
+        ], "caption": "Cuando los datos fluyen solos, tu negocio deja de depender de ti." },
+        { "t0": 34, "t1": 40, "type": "cta", "eyebrow": "DIAGNÓSTICO", "headline": "Empieza el año", "accent": "conectado", "sub": "Audito tus herramientas y te propongo un solo flujo limpio.", "footer_cta": "Solicita propuesta en el link de mi bio" }
+      ],
+      "descripcion": "Arrancar el año comprando otra herramienta de IA no resuelve el caos operativo. Conectar las que ya usas en un solo flujo de 3 nodos te ahorra hasta $1.560/año y elimina el copiar y pegar diario.\n\nSolicita un diagnóstico en el link de mi perfil.",
+      "hashtags": ["#sistemasdigitales", "#automatizacionia", "#emprendedores", "#eficiencia", "#n8n", "#operaciones"]
+    },
+    {
+      "id": "video_06",
+      "dia": "Sábado 02 Ene",
+      "fecha_sugerida": "2027-01-02",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 38,
+      "angulo": "Proceso paso a paso",
+      "angulo_key": "proceso_paso_a_paso",
+      "hook_key": "arquitectura_en_segundos",
+      "visual_key": "diagrama_nodos_animado",
+      "cta_key": "palabra_clave_comentario",
+      "titulo": "De notas de llamada a propuesta PDF en 90 segundos",
+      "gancho_0_3s": "Tardas 2 horas haciendo cada propuesta y la mitad ni responde.",
+      "hook_metric": "90 seg",
+      "hook_sub": "CON CONTROL HUMANO ANTES DE ENVIAR",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "PROCESO PASO A PASO · 06", "headline": "Propuesta PDF", "accent": "en 90 segundos", "sub": "Directo desde el audio o notas de tu reunión.", "big_stat": "90 s", "caption": "Enviar la propuesta el mismo día duplica tu tasa de cierre." },
+        { "t0": 4, "t1": 19, "type": "nodes", "eyebrow": "ARQUITECTURA · 4 NODOS", "title": "Generador con revisión humana", "nodes": [
+          { "tag": "01 ENTRADA", "name": "Audio / Notas de Llamada", "detail": "Subes nota de voz o resumen breve" },
+          { "tag": "02 PROCESO IA", "name": "Extractor de Alcance", "detail": "Estructura objetivos, plazos y tarifa" },
+          { "tag": "03 DISEÑO", "name": "Plantilla PDF de Marca", "detail": "Rellena colores, logo y tablas limpias" },
+          { "tag": "04 CHECKPOINT", "name": "Aprobación Humana", "detail": "Revisas 30 s en tu móvil y envías" }
+        ], "caption": "La IA arma el 90 % del borrador; tú apruebas antes de enviar." },
+        { "t0": 19, "t1": 27, "type": "compare", "eyebrow": "ANTES VS. DESPUÉS", "title": "Velocidad comercial", "before_label": "ANTES · 2 HORAS", "before_items": ["Empiezas en blanco", "Envías 3 días tarde", "El cliente se enfría"], "after_label": "DESPUÉS · 90 SEG", "after_items": ["Plantilla impecable", "Envías en la misma hora", "Cierre en caliente"], "caption": "Velocidad + diseño impecable = autoridad inmediata." },
+        { "t0": 27, "t1": 32, "type": "counter", "eyebrow": "VELOCIDAD DE CIERRE", "title": "Tiempo de entrega", "start": 120, "end": 2, "unit": "minutos", "sub": "De 120 minutos a menos de 2 minutos con tu identidad visual.", "pills": ["Human-in-the-loop", "PDF con marca", "Más cierres"], "caption": "Nunca automatices sin filtro humano en ventas clave." },
+        { "t0": 32, "t1": 38, "type": "cta", "eyebrow": "QUIERO ESTE FLUJO", "headline": "Comenta", "accent": "«PROPUESTA»", "sub": "Te comparto la estructura de prompts y nodos.", "footer_cta": "Guárdalo · Sígueme para flujos reales" }
+      ],
+      "descripcion": "Si tardas 2 horas redactando cada propuesta, estás perdiendo ventas en frío. Con este flujo de 4 nodos pasas del audio de la reunión a un PDF con tu marca en 90 segundos, siempre con aprobación humana antes de enviarlo.\n\nComenta «PROPUESTA» si quieres implementarlo.",
+      "hashtags": ["#propuestas", "#ventasb2b", "#automatizacionia", "#freelancers", "#diseño", "#flujosia"]
+    },
+    {
+      "id": "video_07",
+      "dia": "Domingo 03 Ene",
+      "fecha_sugerida": "2027-01-03",
+      "horas_vet": { "instagram_reels": "12:30", "youtube_shorts": "18:00", "tiktok": "19:30" },
+      "duracion_seg": 38,
+      "angulo": "Ahorro medible",
+      "angulo_key": "ahorro_medible",
+      "hook_key": "antes_vs_despues_visual",
+      "visual_key": "contador_horas_roi",
+      "cta_key": "enlace_propuesta_bio",
+      "titulo": "Seguimiento automático de prospectos: el 70% de ventas",
+      "gancho_0_3s": "El 70 % de tus ventas muere porque nadie hizo seguimiento.",
+      "hook_metric": "+22 %",
+      "hook_sub": "MÁS INGRESOS POR HORA FACTURABLE",
+      "beats": [
+        { "t0": 0, "t1": 4, "type": "hook", "eyebrow": "AHORRO MEDIBLE · 07", "headline": "70 % de ventas", "accent": "muere sin seguimiento", "sub": "No te dijeron que no: solo se les olvidó responder.", "big_stat": "70 %", "caption": "El dinero más fácil de tu negocio ya está en tu bandeja." },
+        { "t0": 4, "t1": 15, "type": "nodes", "eyebrow": "RESCATE AUTOMÁTICO", "title": "Flujo anti-prospectos fríos", "nodes": [
+          { "tag": "01 DISPARADOR", "name": "Lead sin respuesta 48 h", "detail": "Revisa tu CRM cada mañana a las 9:00" },
+          { "tag": "02 CONTEXTO IA", "name": "Redacción Natural", "detail": "Retoma el tema exacto sin sonar a robot" },
+          { "tag": "03 SEGUIMIENTO", "name": "Toque Día 2 y Día 7", "detail": "Envía recordatorio breve por WhatsApp/Email" },
+          { "tag": "04 ALERTA", "name": "Aviso Solo al Responder", "detail": "Tú entras únicamente a cerrar la venta" }
+        ], "caption": "Tu sistema hace el seguimiento; tú solo atiendes al interesado." },
+        { "t0": 15, "t1": 23, "type": "compare", "eyebrow": "ANTES VS. DESPUÉS", "title": "Embudo de ventas", "before_label": "SIN SEGUIMIENTO", "before_items": ["1 mensaje y silencio", "Leads olvidados", "Ingresos irregulares"], "after_label": "CON FLUJO IA", "after_items": ["Seguimiento constante", "Mensajes con contexto", "Cierres predecibles"], "caption": "Dejar de perseguir manualmente libera tiempo y sube cierres." },
+        { "t0": 23, "t1": 32, "type": "counter", "eyebrow": "DATO DE MERCADO · 2026", "title": "Freelancers que automatizan", "start": 0, "end": 22, "unit": "% más / hora", "sub": "Reportan +22 % en ingresos por hora al eliminar trabajo admin.", "pills": ["Seguimiento 48 h", "Cero spam", "Más margen"], "caption": "No trabajes más horas: protege las horas que sí se facturan." },
+        { "t0": 32, "t1": 38, "type": "cta", "eyebrow": "IMPLEMENTACIÓN A MEDIDA", "headline": "Construyamos", "accent": "tu sistema", "sub": "Marca, web, CRM y automatización conectados en un solo lugar.", "footer_cta": "Escríbeme por WhatsApp · Link en bio" }
+      ],
+      "descripcion": "La mayoría de los clientes no rechazan tu propuesta: simplemente se distraen. Este flujo de 4 nodos reactiva prospectos fríos a las 48 h y 7 días con mensajes naturales redactados con IA, y solo te avisa cuando responden.\n\n¿Quieres un sistema así en tu negocio? Escríbeme en el link del perfil.",
+      "hashtags": ["#ventas", "#crm", "#whatsappbusiness", "#automatizacionia", "#freelancers", "#negocios"]
+    }
+  ]
+}
