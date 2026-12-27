@@ -1,0 +1,82 @@
+name: Publish Meta Reels (Instagram & Facebook)
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Acción a ejecutar"
+        required: true
+        default: "verify"
+        type: choice
+        options:
+          - verify
+          - publish
+          - insights
+      video_id:
+        description: "Video de la semana"
+        required: true
+        default: "video_01"
+        type: choice
+        options:
+          - video_01
+          - video_02
+          - video_03
+          - video_04
+          - video_05
+          - video_06
+          - video_07
+      platforms:
+        description: "Redes destino (ig,fb | ig | fb)"
+        required: true
+        default: "ig,fb"
+        type: choice
+        options:
+          - ig,fb
+          - ig
+          - fb
+      dry_run:
+        description: "Modo prueba (sin publicar)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  meta-reels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Meta Graph API action
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+        run: |
+          if [ "${{ inputs.action }}" = "verify" ]; then
+            node scripts/publish-meta-reels.mjs verify
+          elif [ "${{ inputs.action }}" = "publish" ]; then
+            node scripts/publish-meta-reels.mjs publish \
+              --video "${{ inputs.video_id }}" \
+              --platforms "${{ inputs.platforms }}" \
+              --dry-run "${{ inputs.dry_run }}"
+          elif [ "${{ inputs.action }}" = "insights" ]; then
+            node scripts/publish-meta-reels.mjs insights \
+              --video "${{ inputs.video_id }}"
+          fi
+
+      - name: Persist metrics & publish log (if changed)
+        if: ${{ inputs.action != 'verify' && !inputs.dry_run }}
+        run: |
+          git config user.name "robert-design-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ output/semana_actual/reporte_24h_*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Meta Reels: ${{ inputs.action }} ${{ inputs.video_id }}" && git push)

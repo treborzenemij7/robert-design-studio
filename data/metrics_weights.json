@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27T14:58:00Z",
+  "timezone": "America/Caracas",
+  "cycle": 1,
+  "baseline_source": "research_2026_shortform_ai_automation",
+  "weights": {
+    "angles": {
+      "ahorro_medible": 1.25,
+      "contrarian_optimizacion": 1.20,
+      "proceso_paso_a_paso": 1.15
+    },
+    "hook_patterns": {
+      "metrica_dolor_inmediato": 1.30,
+      "comparativa_costo_real": 1.25,
+      "antes_vs_despues_visual": 1.22,
+      "mito_roto_herramientas": 1.18,
+      "arquitectura_en_segundos": 1.15
+    },
+    "visual_structures": {
+      "diagrama_nodos_animado": 1.28,
+      "split_antes_despues": 1.24,
+      "barras_comparativa_precios": 1.22,
+      "contador_horas_roi": 1.20
+    },
+    "cta_types": {
+      "palabra_clave_comentario": 1.25,
+      "guardar_para_implementar": 1.20,
+      "enlace_propuesta_bio": 1.10
+    },
+    "posting_windows_vet": {
+      "ig_reels": "12:30",
+      "yt_shorts": "18:00",
+      "tiktok": "19:30"
+    }
+  },
+  "platform_multipliers": {
+    "instagram_reels": 1.0,
+    "youtube_shorts": 1.0,
+    "tiktok": 1.0
+  },
+  "history": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "video_05",
+  "archivo_video": "./output/semana_actual/video_05.mp4",
+  "formato": "1080x1920 (9:16) H.264 + AAC 24fps",
+  "duracion_seg": 40,
+  "estado": "pendiente_aprobacion",
+  "angulo": "Contrarian / Optimización",
+  "angulo_key": "contrarian_optimizacion",
+  "hook_key": "mito_roto_herramientas",
+  "visual_key": "split_antes_despues",
+  "cta_key": "enlace_propuesta_bio",
+  "titulo": "No necesitas más apps de IA: conecta las que ya pagas",
+  "gancho_0_3s": "No necesitas otra app de IA. Necesitas conectar las 5 que ya pagas.",
+  "descripcion": "Arrancar el año comprando otra herramienta de IA no resuelve el caos operativo. Conectar las que ya usas en un solo flujo de 3 nodos te ahorra hasta $1.560/año y elimina el copiar y pegar diario.\n\nSolicita un diagnóstico en el link de mi perfil.",
+  "hashtags": [
+    "#sistemasdigitales",
+    "#automatizacionia",
+    "#emprendedores",
+    "#eficiencia",
+    "#n8n",
+    "#operaciones"
+  ],
+  "programacion_sugerida": {
+    "dia": "Viernes 01 Ene",
+    "fecha": "2027-01-01",
+    "timezone": "America/Caracas (VET, UTC-4)",
+    "horas": {
+      "instagram_reels": "12:30",
+      "youtube_shorts": "18:00",
+      "tiktok": "19:30"
+    },
+    "destinos": [
+      "Instagram Reels",
+      "YouTube Shorts",
+      "TikTok"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-27T14:58:00Z",
+  "niche": "Automatización operativa con IA y flujos de trabajo prácticos para negocios y freelancers",
+  "benchmark_signals_2026": {
+    "muted_viewing_rate_pct": 80,
+    "viral_shorts_avg_retention_pct": 76,
+    "baseline_shorts_retention_pct": 73,
+    "optimal_duration_sec": [35, 50],
+    "beat_interval_sec": [2.5, 4.5],
+    "cross_platform_safe_zone_1080x1920": {
+      "top": 288,
+      "bottom": 1248,
+      "left": 120,
+      "right": 888,
+      "right_below_840": 780
+    },
+    "watermark_penalty": "Instagram y YouTube penalizan logos cruzados de TikTok; exportar siempre master limpio 1080x1920."
+  },
+  "deconstructed_references": [
+    {
+      "id": "ref_01",
+      "topic": "Lead tracking automatizado sin CRM caro (n8n + Sheets + WhatsApp + Calendar)",
+      "source_signal": "freelance-stack.io / n8n business workflows 2026",
+      "hook_0_3s": "Pierdes 40% de tu semana en tareas que nadie te paga.",
+      "narrative_structure": "Dolor medible -> Mapa de 4 nodos -> Tiempo de respuesta (<45s) -> Ahorro semanal -> CTA",
+      "visual_rhythm": "Dato en frame 0 + aparición secuencial de nodos cada 3.5s con pulso dorado de transferencia",
+      "on_screen_text": "Máx. 6 palabras por línea, serif cursiva en la cifra/palabra clave",
+      "cta": "Guarda este flujo para aplicarlo esta semana / Comenta 'FLUJO'"
+    },
+    {
+      "id": "ref_02",
+      "topic": "Zapier vs Make vs n8n — La trampa del cobro por paso en 2026",
+      "source_signal": "castaldosolutions.it / thanexasolutions.com / amplence.com (Dic 2026)",
+      "hook_0_3s": "El mismo flujo cuesta $300/mes o $10/mes según cómo cobra.",
+      "narrative_structure": "Tesis contrarian -> Unidad de cobro (tarea vs crédito vs ejecución) -> Barras comparativas -> Regla de decisión -> CTA",
+      "visual_rhythm": "Barras animadas que crecen al mismo tiempo para generar contraste instantáneo",
+      "on_screen_text": "Cifras grandes en mono tabular + etiquetas limpias de 2 palabras",
+      "cta": "Comenta 'N8N' si quieres la guía de migración"
+    },
+    {
+      "id": "ref_03",
+      "topic": "Onboarding de cliente en 18 segundos tras confirmar pago",
+      "source_signal": "flozic.ai / booklikeaboss.com (Oct-Dic 2026)",
+      "hook_0_3s": "Un cliente paga y aún armas carpetas y correos a mano.",
+      "narrative_structure": "Antes (45 min manuales) -> Arquitectura 4 nodos -> Después (18 segundos) -> CTA",
+      "visual_rhythm": "Split vertical Antes vs Después + diagrama paso a paso de 4 nodos",
+      "on_screen_text": "Verbos de acción cortos: PAGO -> DRIVE -> BIENVENIDA -> TABLERO",
+      "cta": "Guárdalo y automatiza tu próximo cliente"
+    },
+    {
+      "id": "ref_04",
+      "topic": "Facturas y cobranza automática con IA sin conversaciones incómodas",
+      "source_signal": "fabric.so / biveron.com (2026)",
+      "hook_0_3s": "Perseguir facturas vencidas te cuesta 4.5 horas cada semana.",
+      "narrative_structure": "Costo oculto -> Regla 0 / +3 / +7 días -> Redacción contextual con IA -> Resultado -> CTA",
+      "visual_rhythm": "Línea temporal de 3 hitos + contador de horas recuperadas al año",
+      "on_screen_text": "Día 0: Emite · Día +3: Recuerda · Día +7: Escala",
+      "cta": "Comenta 'COBRO' para ver la plantilla"
+    },
+    {
+      "id": "ref_05",
+      "topic": "5 apps desconectadas ($140/mes) vs 1 sistema conectado ($10/mes)",
+      "source_signal": "fabric.so / brickstech.io (2026)",
+      "hook_0_3s": "No necesitas más apps de IA. Necesitas conectar las que ya pagas.",
+      "narrative_structure": "Crítica a la fragmentación -> Caos de 5 apps -> 1 hub central -> Ahorro anual -> CTA",
+      "visual_rhythm": "5 cajas dispersas colapsando en 1 arquitectura de 3 nodos limpios",
+      "on_screen_text": "$140/mes en 5 apps -> $10/mes en 1 flujo",
+      "cta": "Envía 'SISTEMA' por DM o comenta abajo"
+    }
+  ]
+}

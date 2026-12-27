@@ -1,0 +1,38 @@
+{
+  "id": "video_03",
+  "archivo_video": "./output/semana_actual/video_03.mp4",
+  "formato": "1080x1920 (9:16) H.264 + AAC 24fps",
+  "duracion_seg": 38,
+  "estado": "pendiente_aprobacion",
+  "angulo": "Proceso paso a paso",
+  "angulo_key": "proceso_paso_a_paso",
+  "hook_key": "arquitectura_en_segundos",
+  "visual_key": "diagrama_nodos_animado",
+  "cta_key": "guardar_para_implementar",
+  "titulo": "Onboarding de clientes en 18 segundos (4 nodos)",
+  "gancho_0_3s": "Un cliente te paga y aún armas carpetas y correos a mano.",
+  "descripcion": "Deja de perder 45 minutos cada vez que entra un cliente nuevo. Con estos 4 nodos (Pago -> Drive/Contrato -> IA Bienvenida -> Tablero) todo queda listo en 18 segundos con estándar de agencia.\n\nGuarda este video para montarlo antes de tu próximo cierre.",
+  "hashtags": [
+    "#onboarding",
+    "#automatizacionia",
+    "#agencias",
+    "#freelance",
+    "#flujosdetrabajo",
+    "#n8n"
+  ],
+  "programacion_sugerida": {
+    "dia": "Miércoles 30 Dic",
+    "fecha": "2026-12-30",
+    "timezone": "America/Caracas (VET, UTC-4)",
+    "horas": {
+      "instagram_reels": "12:30",
+      "youtube_shorts": "18:00",
+      "tiktok": "19:30"
+    },
+    "destinos": [
+      "Instagram Reels",
+      "YouTube Shorts",
+      "TikTok"
+    ]
+  }
+}
