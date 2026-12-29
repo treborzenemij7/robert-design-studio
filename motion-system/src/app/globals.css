@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/*
+ * Base neutral del demo: no impone tokens de marca ni paletas.
+ * Los módulos de src/components/motion/ heredan color y fondo del proyecto anfitrión.
+ */
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: Canvas;
+  color: CanvasText;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
